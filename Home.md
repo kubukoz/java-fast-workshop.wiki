@@ -1,1 +1,1 @@
-Welcome to the java-fast-workshop wiki!
+[Linki są tutaj](Links)

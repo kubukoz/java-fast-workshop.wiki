@@ -7,8 +7,8 @@ Welcome to the java-fast-workshop wiki!
 - Git: https://git-scm.com/downloads
 - Gradle: https://services.gradle.org/distributions/gradle-2.11-bin.zip
 
-Jak ktoś ma maca:
-- http://brew.sh/
+Jak ktoś ma maca, zamiast powyższych:
+- `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 - `brew tap caskroom/cask`
 - `brew cask install java`
 - `brew install gradle`
